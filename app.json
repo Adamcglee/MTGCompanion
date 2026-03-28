@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "MTG Companion",
+    "slug": "mtg-companion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2c1810"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.mtgcompanion.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "MTG Companion uses your camera to scan Magic: The Gathering cards and identify them using AI."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2c1810"
+      },
+      "permissions": ["android.permission.CAMERA"],
+      "package": "com.mtgcompanion.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "MTG Companion uses your camera to scan Magic: The Gathering cards."
+        }
+      ]
+    ]
+  }
+}
